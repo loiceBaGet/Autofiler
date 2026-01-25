@@ -1,4 +1,4 @@
-# Wan3060
+# fukidashi
 作って学ぶAndroidアプリ開発[Kotlin対応]（技術評論社刊） で開発するMastodonクライアントアプリのリポジトリです。
 
 ## License
